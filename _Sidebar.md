@@ -1,6 +1,6 @@
-- the blog
-- the site
-- the video site
+- [the blog](rankordie.github.io)
+- [Main Site](RankOrDie.com)
+- [Video Channel](vimeo.com/rankordie)
 - chronology
 - media
 - tips and commentary
